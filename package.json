@@ -1,0 +1,7 @@
+{
+  "name": "node-starter",
+  "private": true,
+  "scripts": {
+    "test": "python3 -B -m unittest -v test_rhino_ai_surfaces"
+  }
+}
